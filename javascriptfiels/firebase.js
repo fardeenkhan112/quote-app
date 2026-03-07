@@ -1,20 +1,24 @@
+// firebase.js
 import { initializeApp } from "https://www.gstatic.com/firebasejs/12.10.0/firebase-app.js";
 import { getAnalytics } from "https://www.gstatic.com/firebasejs/12.10.0/firebase-analytics.js";
 import { getAuth } from "https://www.gstatic.com/firebasejs/12.10.0/firebase-auth.js";
 import { getFirestore } from "https://www.gstatic.com/firebasejs/12.10.0/firebase-firestore.js";
 
+// Firebase config
 const firebaseConfig = {
-  apiKey: import.meta.env.VITE_API_KEY,
-  authDomain: import.meta.env.VITE_AUTH_DOMAIN,
-  projectId: import.meta.env.VITE_PROJECT_ID,
-  storageBucket: import.meta.env.VITE_STORAGE_BUCKET,
-  messagingSenderId: import.meta.env.VITE_MESSAGING_SENDER_ID,
-  appId: import.meta.env.VITE_APP_ID,
-  measurementId: import.meta.env.VITE_MEASUREMENT_ID
+    apiKey: "AIzaSyDw-c7KMsjnzZXMtOfEn75G2HJZolO5c-Y",
+    authDomain: "quote-68a62.firebaseapp.com",
+    projectId: "quote-68a62",
+    storageBucket: "quote-68a62.firebasestorage.app",
+    messagingSenderId: "1050444120210",
+    appId: "1:1050444120210:web:98d943abb20f74f1a4664b",
+    measurementId: "G-MJTC1J2XBH"
 };
 
+// Initialize Firebase
 const app = initializeApp(firebaseConfig);
 const analytics = getAnalytics(app);
 
+// Export auth and db for other JS files
 export const auth = getAuth(app);
 export const db = getFirestore(app);
